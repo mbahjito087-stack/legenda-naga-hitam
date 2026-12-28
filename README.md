@@ -1,57 +1,88 @@
-# 🐉 LEGENDA NAGA HITAM 3D
+# Legenda Naga Hitam
 
-**Action RPG wuxia 3D langsung di browser** — tanpa install, tanpa download. Jelajahi dunia terbuka, pilih kelasmu, tambang Baja Hitam, tempa senjatamu, dan hadapi **Naga Hitam Kuno** di Puncak Naga!
+Game pendekar 3D kecil yang jalan di browser. Satu file HTML, tanpa install,
+tanpa akun, tanpa iklan. Dibuat untuk dimainkan 10–15 menit sekali duduk,
+di HP maupun PC.
 
-![Cover Legenda Naga Hitam](assets/cover.png)
+Sungai di Desa Bambu sudah tiga musim tidak surut, dan orang-orang
+menyalahkan naga yang tidur di puncak. Kapten Liem tidak percaya. Dia tetap
+minta tolong — dan bayarannya, katanya, pedang dapurnya.
 
-## ▶️ Main Sekarang
+**Main di sini: https://mbahjito087-stack.github.io/legenda-naga-hitam/**
 
-**[https://mbahjito087-stack.github.io/legenda-naga-hitam/](https://mbahjito087-stack.github.io/legenda-naga-hitam/)**
+![Layar judul](assets/screenshot-3d-judul.png)
 
-Cukup buka link-nya di browser PC atau HP. Butuh koneksi internet saat pertama kali dimuat.
+## Isinya apa saja
+
+Empat zona yang bisa dijelajahi bebas: Desa Bambu, Hutan Roh, Tambang Baja
+Hitam, dan Puncak Naga. Antar-zona ada gerbang batu kalau lagi malas jalan,
+tapi jalan kaki biasanya lebih menguntungkan — ada peti, jebakan bambu, dan
+papan pengumuman yang sebaiknya dibaca sebelum masuk hutan.
+
+Musuhnya tidak sekadar mengejar. Mereka patroli, mengintai, lalu
+ancang-ancang dulu sebelum menyerang — lingkaran merah di tanah itu
+tandanya, dan itu kesempatanmu menghindar. Pemanah menjaga jarak dan
+menembak dari jauh; algojo tambang menghantam tanah; yang lincah menerjang.
+Di tiap zona ada satu musuh bernama yang memang layak dicari: Si Mata Satu
+dari Dermaga, Janda Sungai yang Menunggu, Biksu Jenggot Besi, dan Penjaga
+Gerbang Terakhir. Mereka menjatuhkan barang bagus. Selalu.
+
+Naganya sendiri punya tiga fase. Di bawah 70% darah dia bangun dan memanggil
+kawan; di bawah 35% sisiknya menyala dan dia mulai menerjang melintasi
+arena. Jujur saja: fase terakhir memang susah. Bawa obat, dan jangan berdiri
+di lingkaran merah.
 
 ![Gameplay](assets/screenshot-3d-gameplay.png)
 
-## ⚔️ Fitur
+## Soal barang dan menempa
 
-- **3 kelas pendekar** — Warrior (pedang), Sorcerer (sihir area), Taoist (petir + heal), masing-masing 3 skill spektakuler ber-cooldown
-- **Dunia 3D terbuka 4 zona** — Desa Bambu → Hutan Roh → Tambang Baja Hitam → Puncak Naga, lengkap dengan pagoda, sungai, hutan bambu & sakura, gunung bersalju berkabut
-- **Boss dunia Naga Hitam Kuno** — naga raksasa bersayap dengan napas bara api dan bar HP epik
-- **Mining & enhance** — tambang kristal Baja Hitam, tempa senjata sampai +10
-- **Spirit rubah pendamping** yang mengikuti dan ikut menyerang
-- **Quest berantai 6 misi**, level/XP, loot langka–epik ber-beam cahaya, minimap live
-- **Efek 3D** — meteor, petir bercabang, cincin gelombang, partikel, screen shake, angka damage melayang
-- **Suara** WebAudio: tebasan, crit, loot, level-up, boss
+Senjata jatuh dengan lima tingkat kelangkaan, dari yang biasa saja sampai
+legendaris, masing-masing dengan imbuhan acak: serangan lebih besar, peluang
+kritis, lari lebih kencang, menyerap darah, atau darah maksimum. Yang tidak
+lebih bagus dari senjatamu sekarang otomatis dilebur jadi Baja Hitam, jadi
+tidak ada loot yang benar-benar sia-sia. Pedang Sisik Naga Hitam hanya jatuh
+dari naganya. Itu memang disengaja.
 
-![Layar Judul](assets/screenshot-3d-judul.png)
+Menempa senjata pakai Baja Hitam hasil tambang. Kalau gagal, bahannya
+hangus tapi senjatanya utuh — itu janji pandai besi desa, dan dia menepatinya.
+Gagal tiga kali berturut-turut, tempaan berikutnya pasti berhasil.
 
-## 🎮 Cara Main
+## Cara main
 
 | Aksi | PC | HP |
 |---|---|---|
-| Bergerak | `W` `A` `S` `D` / tombol panah | Joystick virtual |
-| Serang | `SPASI` / `J` | Tombol serang |
-| Skill 1/2/3 | `1` `2` `3` | Tombol skill |
-| Mining | `E` | Tombol mining |
-| Potion | `Q` | Tombol potion |
-| Enhance senjata | `F` | Tombol enhance |
+| Bergerak | WASD / tombol panah | Joystick kiri |
+| Serang | Spasi / J | Tombol 斬 |
+| Jurus 1/2/3 | 1, 2, 3 | Tombol jurus |
+| Interaksi (peti, gerbang, tambang) | E | Tombol 手 |
+| Minum obat | Q | Ketuk slot obat |
+| Tempa senjata | F | Ketuk slot tempa |
 | Putar kamera | Drag mouse | Geser layar |
 | Zoom | Roda mouse | — |
 
-**Tips:** selesaikan quest berurutan, mining Baja Hitam di zona tambang untuk enhance senjata, dan jangan lawan Naga Hitam sebelum level dan senjatamu cukup kuat!
+Tiga pendekar yang bisa dipilih: Pendekar Pedang (pengawal karavan garam
+yang pensiun), Penyihir Kabut (belajar mantra dari kitab basah, sebagian
+halamannya hilang), dan Pendeta Tao (biara-nya bocor, katanya itu latihan
+kesabaran).
 
-## 🛒 Dukung & Produk Lainnya
+## Catatan jujur
 
-Game ini gratis dimainkan. Produk digital lainnya ada di toko kami:
+- Butuh internet saat pertama dimuat, karena Three.js diambil dari CDN.
+- Di HP, resolusi render dibatasi dan turun sendiri kalau frame rate jeblok.
+  HP kentang tetap bisa main, gambarnya saja yang sedikit lebih lunak.
+- Progres tidak disimpan antar-sesi, kecuali catatan terbaikmu. Ini game
+  sekali duduk, bukan game yang menuntutmu kembali tiap hari.
+- Suara dibuat dari WebAudio, bukan file rekaman. Kecilkan volume kalau
+  lagi di tempat umum; naganya berisik.
 
-**[lynk.id/mbahjito087](https://lynk.id/mbahjito087)**
+## Teknologi
 
-## 🛠️ Teknologi
+Three.js (WebGL) dalam satu file `index.html`, tanpa build step. Dunia,
+karakter, dan musuh semuanya dibangun dari primitif 3D dan kode — tidak ada
+aset gambar eksternal selain screenshot di README ini.
 
-- [Three.js](https://threejs.org/) (WebGL) — dunia 3D low-poly, bayangan lembut, fog, tone mapping ACES
-- Satu file `index.html`, tanpa build step
-- Bahasa Indonesia, jalan di PC & HP
+Lisensi MIT. Pakai, ubah, sebarkan. Kalau menemukan bug, itu mungkin fitur
+yang belum kami sadari.
 
-## 📄 Lisensi
-
-[MIT](LICENSE) — bebas dipakai, dimodifikasi, dan disebarkan.
+Produk digital lain dari pembuatnya ada di
+[lynk.id/mbahjito087](https://lynk.id/mbahjito087).
